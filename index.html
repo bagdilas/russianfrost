@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ремонт холодильного оборудования на Камчатке — RussianFrost.pro (Петропавловск-Камчатский, Елизово)</title>
-    <meta name="description" content="Ремонт и техническое обслуживание торгового, промышленного и бытового холодильного оборудования в Камчатском крае: витрины, шкафы, горки, столы, моноблоки, сплит-системы, рефконтейнеры, чиллеры. Выезд по Петропавловску-Камчатскому, Елизово, Паратунке, Мильково. Тел.: +7 (914) 027-50-40.">
-    <meta name="keywords" content="ремонт холодильного оборудования Камчатка, ремонт холодильных витрин Петропавловск-Камчатский, ремонт холодильников Елизово, ремонт моноблоков сплит-систем Камчатский край, ремонт рефконтейнеров Камчатка, холодильщик Камчатка, ремонт промышленного холода Петропавловск-Камчатский, заправка фреоном Камчатка, russianfrost">
+    <title>РУССКИЙ МОРОЗ (RussianFrost.pro) — Ремонт холодильного оборудования на Камчатке</title>
+    <meta name="description" content="Русский Мороз — ремонт и техническое обслуживание торгового, промышленного и бытового холодильного оборудования в Камчатском крае: витрины, шкафы, горки, столы, моноблоки, сплит-системы, рефконтейнеры, чиллеры. Выезд по Петропавловску-Камчатскому, Елизово, Паратунке, Мильково. Тел.: +7 (914) 027-50-40.">
+    <meta name="keywords" content="Русский Мороз, ремонт холодильного оборудования Камчатка, ремонт холодильных витрин Петропавловск-Камчатский, ремонт холодильников Елизово, ремонт моноблоков сплит-систем Камчатский край, ремонт рефконтейнеров Камчатка, холодильщик Камчатка, ремонт промышленного холода Петропавловск-Камчатский, заправка фреоном Камчатка, russianfrost">
     <meta name="robots" content="index, follow">
     <meta name="referrer" content="origin-when-cross-origin">
     <link rel="canonical" href="https://russianfrost.pro/">
@@ -19,7 +19,7 @@
     <!-- Open Graph / Мессенджеры -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://russianfrost.pro/">
-    <meta property="og:title" content="RussianFrost.pro — Ремонт холодильного оборудования в Петропавловске-Камчатском">
+    <meta property="og:title" content="РУССКИЙ МОРОЗ (RussianFrost.pro) — Ремонт холодильного оборудования в Петропавловске-Камчатском">
     <meta property="og:description" content="Ремонт холодильных витрин, шкафов, горок, столов, моноблоков, сплит-систем, рефконтейнеров и бытовых холодильников в Петропавловске-Камчатском и на Камчатке.">
     <meta property="og:locale" content="ru_RU">
 
@@ -31,7 +31,8 @@
     {
       "@context": "https://schema.org",
       "@type": "HVACBusiness",
-      "name": "RussianFrost.pro — Ремонт холодильного оборудования на Камчатке",
+      "name": "Русский Мороз (RussianFrost.pro) — Ремонт холодильного оборудования на Камчатке",
+      "alternateName": "RussianFrost.pro",
       "url": "https://russianfrost.pro",
       "telephone": "+79140275040",
       "email": "info@russianfrost.pro",
@@ -67,10 +68,10 @@
     }
     </script>
 
-    <!-- Основной шрифт IBM Plex Sans и моноширинный JetBrains Mono -->
+    <!-- Основной шрифт IBM Plex Sans, моноширинный JetBrains Mono и фирменный Russo One -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Russo+One&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -83,6 +84,7 @@
                     fontFamily: {
                         sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
                         mono: ['"JetBrains Mono"', 'monospace'],
+                        brand: ['"Russo One"', 'sans-serif'],
                     },
                     colors: {
                         frost: {
@@ -139,6 +141,19 @@
 
         .font-mono {
             font-family: 'JetBrains Mono', monospace !important;
+        }
+
+        .font-brand {
+            font-family: 'Russo One', sans-serif !important;
+            font-weight: 400 !important;
+        }
+
+        .brand-monolith {
+            color: #ffffff;
+        }
+
+        html.theme-light .brand-monolith {
+            color: #05080f !important;
         }
 
         html.theme-light .text-white {
@@ -395,7 +410,7 @@
                 <!-- Круглый логотип и название (в одну строку без обрезки на мобильных) -->
                 <a href="#top" onclick="goToMainTop(event)" class="flex items-center gap-1.5 sm:gap-3 group focus:outline-none shrink-0">
                     <div class="keep-white w-7 h-7 sm:w-11 sm:h-11 rounded-full bg-black border border-slate-700/80 flex items-center justify-center shadow-inner group-hover:border-frost-400 transition-colors shrink-0">
-                        <svg class="w-4 h-4 sm:w-7 sm:h-7 text-white transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Логотип RussianFrost.pro">
+                        <svg class="w-4 h-4 sm:w-7 sm:h-7 text-white transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Логотип Русский Мороз">
                             <g transform="translate(100,100)" stroke="#ffffff" stroke-linecap="round">
                                 <g>
                                     <line x1="0" y1="0" x2="0" y2="-78" stroke-width="11"/>
@@ -444,10 +459,11 @@
                         </svg>
                     </div>
                     <div class="shrink-0">
-                        <div class="font-mono font-bold text-[11px] sm:text-lg tracking-tight text-white flex items-center whitespace-nowrap leading-tight">
-                            <span>RUSSIANFROST</span><span class="text-frost-400">.PRO</span>
+                        <div class="font-brand brand-monolith text-[12.5px] sm:text-[19px] tracking-[0.04em] uppercase flex items-center gap-1 whitespace-nowrap leading-tight">
+                            <span>РУССКИЙ</span>
+                            <span>МОРОЗ</span>
                         </div>
-                        <div class="text-[8.5px] sm:text-xs text-slate-400 flex items-center gap-0.5 sm:gap-1 whitespace-nowrap leading-tight tracking-tight">
+                        <div class="text-[8.5px] sm:text-xs text-slate-400 flex items-center gap-0.5 sm:gap-1 whitespace-nowrap leading-tight tracking-tight mt-0.5">
                             <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 text-frost-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
                             <span>Петропавловск-Камчатский</span>
                         </div>
@@ -569,7 +585,7 @@
                             <div class="h-px flex-1 divider-line"></div>
                         </div>
                         <p class="pretty-copy text-xs sm:text-sm text-slate-400 mt-1.5">
-                            Только диагностика, ремонт и сервис — продажей оборудования не занимаемся. Работаем с юридическими лицами и ИП по безналичному расчёту с заключением договора и предоставлением закрывающих документов (счёт, акт выполненных работ).
+                            Только диагностика, ремонт и сервис — продажей оборудования не занимаемся. Обслуживаем организации, ИП и частных лиц.
                         </p>
                     </div>
 
@@ -779,8 +795,11 @@
                                         </g>
                                     </svg>
                                 </div>
-                                <div class="font-mono font-bold text-lg text-white">russianfrost.pro</div>
-                                <p class="text-xs text-slate-400 mt-1">
+                                <div class="font-brand brand-monolith text-xl tracking-[0.05em] uppercase flex items-baseline justify-center gap-1.5">
+                                    <span>РУССКИЙ</span>
+                                    <span>МОРОЗ</span>
+                                </div>
+                                <p class="text-xs text-slate-400 mt-2">
                                     Ремонт холодильного оборудования • Петропавловск-Камчатский
                                 </p>
                                 <div class="text-xs text-slate-300 mt-3 font-mono space-y-1">
@@ -1024,7 +1043,7 @@
 
                                     <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4">
                                         <label for="heatActivity" class="block text-xs font-mono text-slate-400 uppercase mb-1.5">Активность людей</label>
-                                        <select id="heatActivity" onchange="calcHeatLoad()" class="w-full bg-slate-950 border border-slate-700 focus:border-frost-400 rounded-lg px-3 py-2.5 text-sm text-white focus:outline-none">
+                                        <select id="heatActivity" onchange="calcHeatLoad()" class="w-full bg-slate-950 border border-slate-700 focus:border-frost-400 rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none">
                                             <option value="100" selected>Спокойное состояние / офис (100 Вт/чел)</option>
                                             <option value="130">Движение / торговый зал (130 Вт/чел)</option>
                                             <option value="200">Физический труд / горячий цех (200 Вт/чел)</option>
@@ -1686,6 +1705,8 @@
         /* ---------------------------------------------------------------
          * 1. АВТОМАТИЧЕСКАЯ ТЕМА ПО ВРЕМЕНИ УСТРОЙСТВА (07:00–18:59 СВЕТЛАЯ)
          * --------------------------------------------------------------- */
+        let isSiteScriptsInitialized = false;
+
         function applyDeviceTimeTheme() {
             const hour = new Date().getHours();
             const isDayTime = hour >= 7 && hour < 19;
@@ -1695,8 +1716,12 @@
             } else {
                 root.classList.remove('theme-light');
             }
-            if (typeof resizeAndDrawIdChart === 'function') {
-                resizeAndDrawIdChart();
+            if (isSiteScriptsInitialized && typeof resizeAndDrawIdChart === 'function') {
+                try {
+                    resizeAndDrawIdChart();
+                } catch (err) {
+                    console.warn('Не удалось перерисовать i,d-диаграмму при смене темы:', err);
+                }
             }
         }
         applyDeviceTimeTheme();
@@ -4454,8 +4479,8 @@
         })();
 
         /* ---------------------------------------------------------------
-         * 9. АНИМАЦИЯ СНЕЖИНОК: МЕДЛЕННОЕ ПАДЕНИЕ, АККУРАТНОЕ ОСЕДАНИЕ
-         *    ПРЯМО НА ВЕРХНЕЙ ГРАНИЦЕ БЛОКОВ И ОСЫПАНИЕ ПРИ ПРОКРУТКЕ
+         * 9. АНИМАЦИЯ СНЕЖИНОК: 10 РЕАЛИСТИЧНЫХ КРИСТАЛЛОВ, ГЛУБИНА,
+         *    ПЛАВНОЕ ПОКАЧИВАНИЕ, ОСЕДАНИЕ НА БЛОКАХ И ОСЫПАНИЕ ПРИ СКРОЛЛЕ
          * --------------------------------------------------------------- */
         (function initCrispSnowflakes() {
             const canvas = document.getElementById("snowCanvas");
@@ -4475,6 +4500,326 @@
                 ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
             }
             setupCanvasSize();
+
+            /* --- Предрендер 10 детальных видов снежинок + мягкий дальний план --- */
+            const SPRITE_SIZE = 128;
+            const SPRITE_HALF = SPRITE_SIZE / 2;
+            const CRYSTAL_R = 52;
+            const CRYSTAL_TYPES_COUNT = 10;
+            const spriteCache = { dark: null, light: null };
+
+            function drawHexPoly(g, radius, rotOffset) {
+                g.beginPath();
+                for (let i = 0; i < 6; i++) {
+                    const a = (i * Math.PI) / 3 + (rotOffset || 0);
+                    const px = Math.cos(a) * radius;
+                    const py = Math.sin(a) * radius;
+                    if (i === 0) g.moveTo(px, py);
+                    else g.lineTo(px, py);
+                }
+                g.closePath();
+            }
+
+            function drawDiamondOnAxis(g, yCenter, halfLen, halfW) {
+                g.beginPath();
+                g.moveTo(0, yCenter - halfLen);
+                g.lineTo(halfW, yCenter);
+                g.lineTo(0, yCenter + halfLen);
+                g.lineTo(-halfW, yCenter);
+                g.closePath();
+            }
+
+            function drawBranchPair(g, yPos, len, angleRad, lineW) {
+                const dx = Math.sin(angleRad) * len;
+                const dy = Math.cos(angleRad) * len;
+                g.lineWidth = lineW;
+                g.beginPath();
+                g.moveTo(0, -yPos);
+                g.lineTo(-dx, -yPos - dy);
+                g.moveTo(0, -yPos);
+                g.lineTo(dx, -yPos - dy);
+                g.stroke();
+            }
+
+            function createSnowflakeSprite(typeIdx, isLightTheme) {
+                const off = document.createElement("canvas");
+                off.width = SPRITE_SIZE;
+                off.height = SPRITE_SIZE;
+                const g = off.getContext("2d");
+
+                const strokeMain = isLightTheme ? "#0284c7" : "#f8fcff";
+                const strokeFine = isLightTheme ? "rgba(3, 105, 161, 0.85)" : "rgba(224, 242, 254, 0.92)";
+                const fillFacet = isLightTheme ? "rgba(14, 145, 231, 0.18)" : "rgba(186, 224, 253, 0.24)";
+                const fillBright = isLightTheme ? "rgba(255, 255, 255, 0.72)" : "rgba(255, 255, 255, 0.55)";
+
+                g.save();
+                g.translate(SPRITE_HALF, SPRITE_HALF);
+
+                // Специальный спрайт мягкой дальней снежинки (атмосферный боке-эффект)
+                if (typeIdx === -1) {
+                    const grad = g.createRadialGradient(0, 0, 2, 0, 0, CRYSTAL_R * 0.92);
+                    if (isLightTheme) {
+                        grad.addColorStop(0, "rgba(2, 132, 199, 0.85)");
+                        grad.addColorStop(0.45, "rgba(56, 172, 246, 0.35)");
+                        grad.addColorStop(1, "rgba(56, 172, 246, 0)");
+                    } else {
+                        grad.addColorStop(0, "rgba(255, 255, 255, 0.95)");
+                        grad.addColorStop(0.45, "rgba(206, 234, 254, 0.38)");
+                        grad.addColorStop(1, "rgba(206, 234, 254, 0)");
+                    }
+                    g.fillStyle = grad;
+                    g.beginPath();
+                    g.arc(0, 0, CRYSTAL_R * 0.92, 0, Math.PI * 2);
+                    g.fill();
+                    g.restore();
+                    return off;
+                }
+
+                g.lineCap = "round";
+                g.lineJoin = "round";
+                g.shadowColor = isLightTheme ? "rgba(3, 105, 161, 0.22)" : "rgba(124, 200, 251, 0.45)";
+                g.shadowBlur = isLightTheme ? 4 : 7;
+
+                const R = CRYSTAL_R;
+
+                // Центральные шестиугольные пластинки/кольца для разных типов кристаллов
+                if (typeIdx === 2 || typeIdx === 3 || typeIdx === 6) {
+                    drawHexPoly(g, typeIdx === 2 ? R * 0.62 : R * 0.38, Math.PI / 6);
+                    g.fillStyle = fillFacet;
+                    g.fill();
+                    g.strokeStyle = strokeMain;
+                    g.lineWidth = 2.4;
+                    g.stroke();
+
+                    drawHexPoly(g, typeIdx === 2 ? R * 0.32 : R * 0.19, Math.PI / 6);
+                    g.fillStyle = fillBright;
+                    g.fill();
+                    g.strokeStyle = strokeFine;
+                    g.lineWidth = 1.6;
+                    g.stroke();
+                } else if (typeIdx === 4 || typeIdx === 7) {
+                    drawHexPoly(g, R * 0.46, Math.PI / 6);
+                    g.strokeStyle = strokeFine;
+                    g.lineWidth = 2.1;
+                    g.stroke();
+                    drawHexPoly(g, R * 0.22, 0);
+                    g.fillStyle = fillFacet;
+                    g.fill();
+                    g.strokeStyle = strokeMain;
+                    g.lineWidth = 1.8;
+                    g.stroke();
+                } else {
+                    drawHexPoly(g, R * 0.16, Math.PI / 6);
+                    g.fillStyle = fillFacet;
+                    g.fill();
+                    g.strokeStyle = strokeMain;
+                    g.lineWidth = 1.8;
+                    g.stroke();
+                }
+
+                // 6 симметричных лучей с уникальным кристаллическим узором для каждого типа
+                for (let arm = 0; arm < 6; arm++) {
+                    g.save();
+                    g.rotate((arm * Math.PI) / 3);
+                    g.strokeStyle = strokeMain;
+
+                    if (typeIdx === 0) {
+                        // 0. Классический звёздный дендрит (3 яруса ветвей + микроветочки)
+                        g.lineWidth = 3.0;
+                        g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -R); g.stroke();
+                        drawBranchPair(g, R * 0.32, R * 0.32, Math.PI / 3, 2.2);
+                        drawBranchPair(g, R * 0.56, R * 0.36, Math.PI / 3, 2.1);
+                        drawBranchPair(g, R * 0.78, R * 0.20, Math.PI / 3, 1.8);
+                        // Микроветочки второго порядка на средних лучах
+                        g.strokeStyle = strokeFine;
+                        g.lineWidth = 1.4;
+                        [-1, 1].forEach((side) => {
+                            const bx = side * Math.sin(Math.PI / 3) * R * 0.21;
+                            const by = -R * 0.56 - Math.cos(Math.PI / 3) * R * 0.21;
+                            g.beginPath();
+                            g.moveTo(bx, by);
+                            g.lineTo(bx + side * 6, by - 7);
+                            g.moveTo(bx, by);
+                            g.lineTo(bx, by - 9);
+                            g.stroke();
+                        });
+                    } else if (typeIdx === 1) {
+                        // 1. Папоротниковый дендрит (густые еловые ветви + ромб на вершине)
+                        g.lineWidth = 2.8;
+                        g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -R * 0.94); g.stroke();
+                        const tiers = [
+                            [0.24, 0.19], [0.38, 0.29], [0.52, 0.33], [0.66, 0.25], [0.79, 0.15]
+                        ];
+                        tiers.forEach(([pos, len]) => {
+                            drawBranchPair(g, R * pos, R * len, Math.PI / 3.1, 1.75);
+                        });
+                        drawDiamondOnAxis(g, -R * 0.92, R * 0.10, R * 0.06);
+                        g.fillStyle = fillBright;
+                        g.fill();
+                        g.strokeStyle = strokeMain;
+                        g.lineWidth = 1.6;
+                        g.stroke();
+                    } else if (typeIdx === 2) {
+                        // 2. Секторная шестиугольная пластинка (настоящие ледяные грани)
+                        g.lineWidth = 2.4;
+                        g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -R * 0.92); g.stroke();
+                        // Широкий кристаллический лепесток на конце каждого луча
+                        g.beginPath();
+                        g.moveTo(0, -R * 0.54);
+                        g.lineTo(-R * 0.17, -R * 0.72);
+                        g.lineTo(-R * 0.12, -R * 0.88);
+                        g.lineTo(0, -R * 0.98);
+                        g.lineTo(R * 0.12, -R * 0.88);
+                        g.lineTo(R * 0.17, -R * 0.72);
+                        g.closePath();
+                        g.fillStyle = fillFacet;
+                        g.fill();
+                        g.lineWidth = 2.1;
+                        g.stroke();
+                        // Внутренние рёбра грани
+                        g.strokeStyle = strokeFine;
+                        drawBranchPair(g, R * 0.62, R * 0.18, Math.PI / 3, 1.4);
+                    } else if (typeIdx === 3) {
+                        // 3. Широковетвистый кристалл (ромбовидные лепестки + боковые шипы)
+                        g.lineWidth = 2.7;
+                        g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -R * 0.96); g.stroke();
+                        drawDiamondOnAxis(g, -R * 0.56, R * 0.18, R * 0.11);
+                        g.fillStyle = fillFacet;
+                        g.fill();
+                        g.lineWidth = 2.0;
+                        g.stroke();
+                        drawDiamondOnAxis(g, -R * 0.86, R * 0.13, R * 0.08);
+                        g.fillStyle = fillBright;
+                        g.fill();
+                        g.stroke();
+                        drawBranchPair(g, R * 0.35, R * 0.24, Math.PI / 3, 1.9);
+                    } else if (typeIdx === 4) {
+                        // 4. Ажурная розетка с двойным кольцом и раздвоенными концами
+                        g.lineWidth = 2.5;
+                        g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -R * 0.95); g.stroke();
+                        drawBranchPair(g, R * 0.46, R * 0.26, Math.PI / 3, 2.0);
+                        drawBranchPair(g, R * 0.70, R * 0.24, Math.PI / 3, 1.8);
+                        drawBranchPair(g, R * 0.86, R * 0.13, Math.PI / 4, 1.7);
+                        // Короткая перемычка
+                        g.strokeStyle = strokeFine;
+                        g.lineWidth = 1.6;
+                        g.beginPath();
+                        g.moveTo(-R * 0.12, -R * 0.60);
+                        g.lineTo(R * 0.12, -R * 0.60);
+                        g.stroke();
+                    } else if (typeIdx === 5) {
+                        // 5. Кристалл-стрела (наконечники-шевроны вдоль оси)
+                        g.lineWidth = 3.0;
+                        g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -R); g.stroke();
+                        drawBranchPair(g, R * 0.28, R * 0.22, Math.PI / 2.6, 2.3);
+                        drawBranchPair(g, R * 0.48, R * 0.30, Math.PI / 3.2, 2.2);
+                        drawBranchPair(g, R * 0.68, R * 0.24, Math.PI / 3.4, 2.0);
+                        // Двойной наконечник-стрела
+                        g.beginPath();
+                        g.moveTo(-R * 0.11, -R * 0.80);
+                        g.lineTo(0, -R * 0.98);
+                        g.lineTo(R * 0.11, -R * 0.80);
+                        g.lineTo(0, -R * 0.86);
+                        g.closePath();
+                        g.fillStyle = fillBright;
+                        g.fill();
+                        g.lineWidth = 1.7;
+                        g.stroke();
+                    } else if (typeIdx === 6) {
+                        // 6. Пластинка с изящными морозными лучами
+                        g.lineWidth = 2.6;
+                        g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -R * 0.98); g.stroke();
+                        drawBranchPair(g, R * 0.48, R * 0.28, Math.PI / 3, 2.1);
+                        drawBranchPair(g, R * 0.66, R * 0.24, Math.PI / 3, 1.9);
+                        drawBranchPair(g, R * 0.82, R * 0.15, Math.PI / 3, 1.6);
+                    } else if (typeIdx === 7) {
+                        // 7. Гранёная ледяная звезда с кристаллическими бутонами на ветках
+                        g.lineWidth = 2.6;
+                        g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -R * 0.94); g.stroke();
+                        drawBranchPair(g, R * 0.44, R * 0.34, Math.PI / 3, 2.0);
+                        drawBranchPair(g, R * 0.72, R * 0.18, Math.PI / 3, 1.8);
+                        // Крошечные ледяные ромбики на концах боковых лучей
+                        [-1, 1].forEach((side) => {
+                            const bx = side * Math.sin(Math.PI / 3) * R * 0.34;
+                            const by = -R * 0.44 - Math.cos(Math.PI / 3) * R * 0.34;
+                            g.beginPath();
+                            g.arc(bx, by, 3.0, 0, Math.PI * 2);
+                            g.fillStyle = fillBright;
+                            g.fill();
+                            g.lineWidth = 1.5;
+                            g.stroke();
+                        });
+                        g.beginPath();
+                        g.arc(0, -R * 0.94, 3.3, 0, Math.PI * 2);
+                        g.fillStyle = fillBright;
+                        g.fill();
+                        g.stroke();
+                    } else if (typeIdx === 8) {
+                        // 8. Морозная розетка-трезубец (пышные тройные вершины)
+                        g.lineWidth = 2.8;
+                        g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -R * 0.96); g.stroke();
+                        drawBranchPair(g, R * 0.36, R * 0.28, Math.PI / 3, 2.2);
+                        // Трезубец на конце луча
+                        g.lineWidth = 2.0;
+                        g.beginPath();
+                        g.moveTo(0, -R * 0.66);
+                        g.lineTo(-R * 0.19, -R * 0.85);
+                        g.moveTo(0, -R * 0.66);
+                        g.lineTo(R * 0.19, -R * 0.85);
+                        g.moveTo(-R * 0.11, -R * 0.76);
+                        g.lineTo(-R * 0.24, -R * 0.76);
+                        g.moveTo(R * 0.11, -R * 0.76);
+                        g.lineTo(R * 0.24, -R * 0.76);
+                        g.stroke();
+                        drawDiamondOnAxis(g, -R * 0.46, R * 0.08, R * 0.06);
+                        g.fillStyle = fillBright;
+                        g.fill();
+                        g.lineWidth = 1.4;
+                        g.stroke();
+                    } else {
+                        // 9. Тонкая филигранная звезда (ажурная резьба + тонкие перья)
+                        g.lineWidth = 2.1;
+                        g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -R); g.stroke();
+                        drawBranchPair(g, R * 0.26, R * 0.24, Math.PI / 3, 1.7);
+                        drawBranchPair(g, R * 0.44, R * 0.36, Math.PI / 3, 1.7);
+                        drawBranchPair(g, R * 0.64, R * 0.28, Math.PI / 3, 1.6);
+                        drawBranchPair(g, R * 0.80, R * 0.16, Math.PI / 3, 1.5);
+                        // Изящная внутренняя арка между лучами
+                        g.strokeStyle = strokeFine;
+                        g.lineWidth = 1.4;
+                        g.beginPath();
+                        g.moveTo(-R * 0.14, -R * 0.30);
+                        g.quadraticCurveTo(0, -R * 0.42, R * 0.14, -R * 0.30);
+                        g.stroke();
+                    }
+
+                    g.restore();
+                }
+
+                // Блестящее ледяное ядро в центре кристалла
+                g.fillStyle = isLightTheme ? "#e0f2fe" : "#ffffff";
+                g.beginPath();
+                g.arc(0, 0, 3.0, 0, Math.PI * 2);
+                g.fill();
+
+                g.restore();
+                return off;
+            }
+
+            function getSpriteSet(isLightTheme) {
+                const key = isLightTheme ? "light" : "dark";
+                if (!spriteCache[key]) {
+                    const crystals = [];
+                    for (let i = 0; i < CRYSTAL_TYPES_COUNT; i++) {
+                        crystals.push(createSnowflakeSprite(i, isLightTheme));
+                    }
+                    spriteCache[key] = {
+                        crystals: crystals,
+                        bokeh: createSnowflakeSprite(-1, isLightTheme)
+                    };
+                }
+                return spriteCache[key];
+            }
 
             const snowPileByElement = new WeakMap();
 
@@ -4500,13 +4845,13 @@
             }
 
             function getSnowPileData(el, usableW) {
-                const binWidth = 10;
+                const binWidth = 11;
                 const binCount = Math.max(8, Math.floor(usableW / binWidth));
                 let data = snowPileByElement.get(el);
                 if (!data || Math.abs(data.binCount - binCount) > 6) {
                     const bins = new Array(binCount);
                     for (let i = 0; i < binCount; i++) {
-                        bins[i] = { h: 0, count: 0, maxH: 3.8 + (Math.random() * 2.4) };
+                        bins[i] = { h: 0, count: 0, maxH: 4.5 + (Math.random() * 2.8) };
                     }
                     data = { binCount: binCount, bins: bins, landedFlakes: [] };
                     snowPileByElement.set(el, data);
@@ -4514,60 +4859,21 @@
                 return data;
             }
 
-            function drawSnowflakeCrystal(ctx, x, y, radius, angle, alpha, isLightTheme, variant, isLanded) {
+            function drawSnowflakeCrystal(ctx, x, y, radius, angle, alpha, isLightTheme, variant, isLanded, tiltScale, isBokeh) {
+                const sprites = getSpriteSet(isLightTheme);
+                const img = isBokeh ? sprites.bokeh : sprites.crystals[variant % CRYSTAL_TYPES_COUNT];
+                const drawSize = radius * (SPRITE_SIZE / CRYSTAL_R);
+                const halfDraw = drawSize * 0.5;
+
                 ctx.save();
                 ctx.translate(x, y);
                 ctx.rotate(angle);
-                ctx.lineCap = "round";
-
-                const drawBranches = function () {
-                    for (let arm = 0; arm < 6; arm++) {
-                        ctx.beginPath();
-                        ctx.moveTo(0, 0);
-                        ctx.lineTo(0, -radius);
-                        if (radius >= 2.2) {
-                            const bPos1 = -radius * 0.52;
-                            const bLen1 = radius * (variant === 1 ? 0.42 : 0.34);
-                            ctx.moveTo(0, bPos1);
-                            ctx.lineTo(-bLen1 * 0.72, bPos1 - bLen1 * 0.68);
-                            ctx.moveTo(0, bPos1);
-                            ctx.lineTo(bLen1 * 0.72, bPos1 - bLen1 * 0.68);
-                        }
-                        if (radius >= 4.2 || (radius >= 3.2 && variant === 2)) {
-                            const bPos2 = -radius * 0.77;
-                            const bLen2 = radius * 0.24;
-                            ctx.moveTo(0, bPos2);
-                            ctx.lineTo(-bLen2 * 0.72, bPos2 - bLen2 * 0.65);
-                            ctx.moveTo(0, bPos2);
-                            ctx.lineTo(bLen2 * 0.72, bPos2 - bLen2 * 0.65);
-                        }
-                        ctx.stroke();
-                        ctx.rotate(Math.PI / 3);
-                    }
-                };
-
-                const baseLineW = Math.min(1.55, Math.max(0.75, radius * 0.19));
-
-                if (isLanded) {
-                    ctx.strokeStyle = isLightTheme
-                        ? "rgba(3, 105, 161, " + Math.min(0.40, alpha * 0.45) + ")"
-                        : "rgba(7, 14, 28, " + Math.min(0.60, alpha * 0.68) + ")";
-                    ctx.lineWidth = baseLineW + 0.55;
-                    drawBranches();
+                if (!isLanded && !isBokeh && tiltScale !== 1) {
+                    // Лёгкое 3D-покачивание ледяного кристалла в потоке воздуха
+                    ctx.scale(tiltScale, 1);
                 }
-
-                ctx.strokeStyle = isLightTheme
-                    ? "rgba(2, 132, 199, " + Math.min(0.88, isLanded ? alpha + 0.08 : alpha) + ")"
-                    : "rgba(244, 250, 255, " + Math.min(0.95, alpha) + ")";
-                ctx.lineWidth = baseLineW;
-                drawBranches();
-
-                ctx.fillStyle = isLightTheme
-                    ? "rgba(224, 242, 254, " + Math.min(0.92, alpha) + ")"
-                    : "rgba(255, 255, 255, " + Math.min(0.92, alpha) + ")";
-                ctx.beginPath();
-                ctx.arc(0, 0, Math.min(1.3, Math.max(0.55, radius * 0.14)), 0, Math.PI * 2);
-                ctx.fill();
+                ctx.globalAlpha = Math.max(0.05, Math.min(1, alpha));
+                ctx.drawImage(img, -halfDraw, -halfDraw, drawSize, drawSize);
                 ctx.restore();
             }
 
@@ -4581,17 +4887,17 @@
                     const lf = data.landedFlakes[i];
                     const x = rect.left + padX + lf.relX * usableW;
                     const y = borderY - lf.r * 0.42 - lf.liftY;
-                    lf.opacity -= 0.00006;
-                    drawSnowflakeCrystal(ctx, x, y, lf.r, lf.angle, lf.opacity, isLightTheme, lf.variant, true);
+                    lf.opacity -= 0.000045;
+                    drawSnowflakeCrystal(ctx, x, y, lf.r, lf.angle, lf.opacity, isLightTheme, lf.variant, true, 1, false);
                 }
 
                 for (let i = data.landedFlakes.length - 1; i >= 0; i--) {
-                    if (data.landedFlakes[i].opacity <= 0.12) {
+                    if (data.landedFlakes[i].opacity <= 0.14) {
                         const deadBin = data.landedFlakes[i].binIdx;
                         data.landedFlakes.splice(i, 1);
                         for (let k = 0; k < data.landedFlakes.length; k++) {
                             if (data.landedFlakes[k].binIdx === deadBin && data.landedFlakes[k].liftY > 0) {
-                                data.landedFlakes[k].liftY = Math.max(0, data.landedFlakes[k].liftY - 2.0);
+                                data.landedFlakes[k].liftY = Math.max(0, data.landedFlakes[k].liftY - 2.2);
                             }
                         }
                         removedAny = true;
@@ -4600,54 +4906,60 @@
                 if (removedAny) syncBinHeights(data);
             }
 
-            const baseFlakesCount = Math.min(95, Math.max(50, Math.floor(width / 16)));
+            const baseFlakesCount = Math.min(105, Math.max(54, Math.floor(width / 15)));
             const flakes = [];
 
             function createFallingFlake(randomY) {
                 const tier = Math.random();
-                let r, speedY, opacity, windSens, swayAmp;
-                if (tier < 0.45) {
-                    // Мелкие дальние снежинки
-                    r = 1.5 + Math.random() * 1.4;
-                    speedY = 0.15 + Math.random() * 0.16;
-                    opacity = 0.34 + Math.random() * 0.22;
+                let r, speedY, opacity, windSens, swayAmp, isBokeh = false;
+                if (tier < 0.36) {
+                    // Дальний атмосферный план (мелкие кристаллы и мягкий пушистый снег)
+                    r = 1.8 + Math.random() * 1.6;
+                    speedY = 0.14 + Math.random() * 0.15;
+                    opacity = 0.30 + Math.random() * 0.22;
                     windSens = 0.95 + Math.random() * 0.45;
-                    swayAmp = 0.34 + Math.random() * 0.40;
-                } else if (tier < 0.83) {
-                    // Средние снежинки
-                    r = 3.0 + Math.random() * 2.2;
-                    speedY = 0.26 + Math.random() * 0.20;
-                    opacity = 0.52 + Math.random() * 0.24;
-                    windSens = 0.70 + Math.random() * 0.35;
-                    swayAmp = 0.24 + Math.random() * 0.32;
+                    swayAmp = 0.30 + Math.random() * 0.36;
+                    isBokeh = Math.random() < 0.55;
+                } else if (tier < 0.80) {
+                    // Средний план — чёткие разнообразные снежинки
+                    r = 4.2 + Math.random() * 3.1;
+                    speedY = 0.25 + Math.random() * 0.22;
+                    opacity = 0.54 + Math.random() * 0.24;
+                    windSens = 0.68 + Math.random() * 0.34;
+                    swayAmp = 0.24 + Math.random() * 0.30;
                 } else {
-                    // Крупные ближние снежинки
-                    r = 5.3 + Math.random() * 3.0;
-                    speedY = 0.38 + Math.random() * 0.24;
-                    opacity = 0.68 + Math.random() * 0.24;
-                    windSens = 0.48 + Math.random() * 0.28;
-                    swayAmp = 0.16 + Math.random() * 0.24;
+                    // Ближний план — крупные, хорошо различимые кристаллы, на которые приятно залипать
+                    r = 7.8 + Math.random() * 4.8;
+                    speedY = 0.34 + Math.random() * 0.24;
+                    opacity = 0.64 + Math.random() * 0.26;
+                    windSens = 0.45 + Math.random() * 0.26;
+                    swayAmp = 0.18 + Math.random() * 0.26;
                 }
                 return {
                     x: Math.random() * width,
-                    y: randomY ? Math.random() * height : -14 - Math.random() * 30,
+                    y: randomY ? Math.random() * height : -18 - Math.random() * 36,
                     r: r,
                     speedY: speedY,
-                    baseDriftX: (Math.random() - 0.5) * 0.18,
+                    baseDriftX: (Math.random() - 0.5) * 0.16,
                     windSens: windSens,
                     swayPhase: Math.random() * Math.PI * 2,
-                    swaySpeed: 0.008 + Math.random() * 0.017,
+                    swaySpeed: 0.007 + Math.random() * 0.015,
                     swayAmp: swayAmp,
                     turbPhase: Math.random() * Math.PI * 2,
-                    turbSpeed: 0.019 + Math.random() * 0.028,
-                    turbAmp: 0.10 + Math.random() * 0.28,
+                    turbSpeed: 0.016 + Math.random() * 0.025,
+                    turbAmp: 0.09 + Math.random() * 0.24,
                     bobPhase: Math.random() * Math.PI * 2,
-                    bobSpeed: 0.007 + Math.random() * 0.013,
-                    bobAmp: 0.14 + Math.random() * 0.24,
+                    bobSpeed: 0.006 + Math.random() * 0.012,
+                    bobAmp: 0.13 + Math.random() * 0.22,
+                    tiltPhase: Math.random() * Math.PI * 2,
+                    tiltSpeed: 0.008 + Math.random() * 0.014,
+                    glintPhase: Math.random() * Math.PI * 2,
+                    glintSpeed: 0.015 + Math.random() * 0.022,
                     angle: Math.random() * Math.PI * 2,
-                    spin: (Math.random() - 0.5) * 0.010,
+                    spin: (Math.random() - 0.5) * 0.009,
                     opacity: opacity,
-                    variant: Math.floor(Math.random() * 3),
+                    variant: Math.floor(Math.random() * CRYSTAL_TYPES_COUNT),
+                    isBokeh: isBokeh,
                     ignoreTargetsFrames: 0,
                     isAvalanche: false
                 };
@@ -4679,9 +4991,9 @@
 
                 // Плавно меняющийся порывистый ветер (негармоническая сумма синусоид)
                 const globalWind =
-                    Math.sin(globalTime * 0.0042) * 0.34 +
-                    Math.sin(globalTime * 0.0107 + 1.9) * 0.19 +
-                    Math.cos(globalTime * 0.0023 + 0.5) * 0.14;
+                    Math.sin(globalTime * 0.0038) * 0.34 +
+                    Math.sin(globalTime * 0.0097 + 1.9) * 0.18 +
+                    Math.cos(globalTime * 0.0021 + 0.5) * 0.14;
 
                 const isLight = document.documentElement.classList.contains("theme-light");
                 const headerBottom = headerEl ? headerEl.getBoundingClientRect().bottom : 80;
@@ -4718,6 +5030,7 @@
                                     nf.angle = det.angle;
                                     nf.opacity = det.opacity;
                                     nf.variant = det.variant;
+                                    nf.isBokeh = false;
                                     nf.ignoreTargetsFrames = 24 + Math.floor(Math.random() * 18);
                                     nf.isAvalanche = true;
                                     flakes.push(nf);
@@ -4746,6 +5059,8 @@
                     f.swayPhase += f.swaySpeed;
                     f.turbPhase += f.turbSpeed;
                     f.bobPhase += f.bobSpeed;
+                    f.tiltPhase += f.tiltSpeed;
+                    f.glintPhase += f.glintSpeed;
 
                     const dx =
                         globalWind * f.windSens +
@@ -4756,12 +5071,12 @@
 
                     f.x += dx;
                     f.y += dy;
-                    f.angle += f.spin + dx * 0.006;
+                    f.angle += f.spin + dx * 0.0055;
 
                     if (f.ignoreTargetsFrames > 0) f.ignoreTargetsFrames--;
 
                     let landed = false;
-                    if (f.ignoreTargetsFrames <= 0 && f.y > headerBottom + 6) {
+                    if (!f.isBokeh && f.ignoreTargetsFrames <= 0 && f.y > headerBottom + 6) {
                         for (let j = 0; j < visibleTargets.length; j++) {
                             const t = visibleTargets[j];
                             const r = t.rect;
@@ -4773,7 +5088,7 @@
                                 const bin = t.data.bins[binIdx];
                                 const landingCenterY = r.top - f.r * 0.42 - bin.h;
 
-                                if (prevY <= landingCenterY + 1.8 && f.y >= landingCenterY - 1.8) {
+                                if (prevY <= landingCenterY + 2.0 && f.y >= landingCenterY - 2.0) {
                                     let targetBinIdx = binIdx;
                                     let targetRelX = relX;
                                     const leftIdx = Math.max(0, binIdx - 1);
@@ -4794,9 +5109,9 @@
                                         relX: targetRelX,
                                         liftY: liftY,
                                         binIdx: targetBinIdx,
-                                        r: Math.min(f.r, 5.2),
+                                        r: Math.min(f.r, 6.8),
                                         angle: f.angle + (Math.random() - 0.5) * 0.15,
-                                        opacity: Math.min(0.92, f.opacity + 0.08),
+                                        opacity: Math.min(0.94, f.opacity + 0.10),
                                         variant: f.variant
                                     });
                                     syncBinHeights(t.data);
@@ -4807,7 +5122,7 @@
                         }
                     }
 
-                    if (landed || f.y > height + 16) {
+                    if (landed || f.y > height + 24) {
                         if (f.isAvalanche && flakes.length > baseFlakesCount) {
                             flakes.splice(i, 1);
                         } else {
@@ -4816,10 +5131,26 @@
                         continue;
                     }
 
-                    if (f.x > width + 12) f.x = -12;
-                    if (f.x < -12) f.x = width + 12;
+                    if (f.x > width + 18) f.x = -18;
+                    if (f.x < -18) f.x = width + 18;
 
-                    drawSnowflakeCrystal(ctx, f.x, f.y, f.r, f.angle, f.opacity, isLight, f.variant, false);
+                    // Плавное 3D-покачивание и деликатный блеск граней кристалла
+                    const tiltScale = 0.76 + 0.24 * Math.abs(Math.cos(f.tiltPhase));
+                    const glintBoost = f.isBokeh ? 0 : Math.pow(Math.max(0, Math.sin(f.glintPhase)), 6) * 0.22;
+
+                    drawSnowflakeCrystal(
+                        ctx,
+                        f.x,
+                        f.y,
+                        f.r,
+                        f.angle,
+                        f.opacity + glintBoost,
+                        isLight,
+                        f.variant,
+                        false,
+                        tiltScale,
+                        f.isBokeh
+                    );
                 }
 
                 requestAnimationFrame(animateSnow);
@@ -4838,14 +5169,40 @@
             }
         }, { passive: true });
 
-        document.addEventListener('DOMContentLoaded', () => {
-            initFreonButtons();
-            selectFreon('404');
-            calcHeatLoad();
-            onElecPowerInput(document.getElementById('elecPowerKw').value);
-            calcPsychrometrics();
-            syncActiveNavState();
-        });
+        function runSiteInitialization() {
+            if (isSiteScriptsInitialized) return;
+            isSiteScriptsInitialized = true;
+
+            try {
+                if (typeof initFreonButtons === 'function') {
+                    initFreonButtons();
+                }
+                if (typeof selectFreon === 'function') {
+                    selectFreon('404');
+                }
+                if (typeof calcHeatLoad === 'function') {
+                    calcHeatLoad();
+                }
+                const elecPowerInput = document.getElementById('elecPowerKw');
+                if (elecPowerInput && typeof onElecPowerInput === 'function') {
+                    onElecPowerInput(elecPowerInput.value);
+                }
+                if (typeof calcPsychrometrics === 'function') {
+                    calcPsychrometrics();
+                }
+                if (typeof syncActiveNavState === 'function') {
+                    syncActiveNavState();
+                }
+            } catch (err) {
+                console.error('Ошибка при инициализации инструментов сайта:', err);
+            }
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', runSiteInitialization);
+        } else {
+            runSiteInitialization();
+        }
     </script>
 </body>
 </html>
