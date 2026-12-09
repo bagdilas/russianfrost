@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
+Disallow: /docs/
+
+User-agent: Yandex
+Allow: /
+Disallow: /docs/
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term /
 
 Sitemap: https://russianfrost.pro/sitemap.xml
